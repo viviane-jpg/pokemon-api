@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pokédex API</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Pokédex - API</h1>
+  </header>
+  
+  <!-- Barra de pesquisa -->
+  <section id="searchPokemon">
+    <div class="search-box">
+      <input id="pokemonInput" type="text" placeholder="Digite o nome do Pokémon">
+      <button onclick="buscarPokemon()">🔍</button>
+    </div>
+  </section>
+
+  <!-- Cards -->
+  <section class="pokemon-container">
+    <!-- Aqui aparece o Pokémon buscado -->
+    <div id="result"></div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+body {
+    font-family: "Roboto", sans-serif;
+    background: #f5f5f5;
+    margin: 0;
+    padding: 0;
+}
+header {
+    background: #ef5350;
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+/* CENTRALIZAR BUSCA */
+#searchPokemon {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+/* CAIXA DE BUSCA BONITA */
+.search-box {
+    display: flex;
+    background: white;
+    padding: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+.search-box input {
+    padding: 12px;
+    width: 250px;
+    border: none;
+    font-size: 16px;
+}
+.search-box button {
+    background: #ef5350;
+    border: none;
+    color: white;
+    font-size: 18px;
+    padding: 15px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+.search-box button:hover {
+    background: #c62828;
+}
+/* CONTAINER */
+.pokemon-container {
+    display: flex;
+    gap: 20px;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+/* CARD */
+.card {
+    background: #DCDCDC;
+    padding: 20px;
+    border-radius: 10px;
+    width: 180px;
+    text-align: center;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    animation: fadeIn .4s ease;
+}
+/* IMAGEM */
+.card img {
+    width: 200px;
+}
+.card h3 {
+    margin: 10px 0 5px;
+}
+.card p {
+    color: #333;
+}
